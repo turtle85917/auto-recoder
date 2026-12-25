@@ -1,0 +1,44 @@
+{
+  "bronze": {
+    "background": "backgrounds/bronze.png",
+    "base": "#1e1926",
+    "start": "#e07139",
+    "accent": "#ffb77a"
+  },
+  "silver": {
+    "background": "backgrounds/silver.png",
+    "base": "#141c30",
+    "start": "#6395c2",
+    "accent": "#c1ddf8"
+  },
+  "gold": {
+    "background": "backgrounds/gold.png",
+    "base": "#19172e",
+    "start": "#ed982d",
+    "accent": "#ffda78"
+  },
+  "platinum": {
+    "background": "backgrounds/platinum.png",
+    "base": "#0b1c29",
+    "start": "#11ba9e",
+    "accent": "#6de5cf"
+  },
+  "diamond": {
+    "background": "backgrounds/diamond.png",
+    "base": "#0e1934",
+    "start": "#3481f6",
+    "accent": "#7bd8ff"
+  },
+  "ruby": {
+    "background": "backgrounds/ruby.png",
+    "base": "#241225",
+    "start": "#ef2963",
+    "accent": "#ff94ac"
+  },
+  "master": {
+    "background": "backgrounds/master.png",
+    "base": "#1a1430",
+    "start": "#a862fc",
+    "accent": "#edb2ff"
+  }
+}
